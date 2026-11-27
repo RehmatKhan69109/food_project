@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>food</title>
+   <!-- food css-->
+     <link  rel="stylesheet" href="/stylesheets/food.css">
+    <!--bootstrap css-->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- googles fonts-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+<!--jquery-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<!--javascripit -->
+<Script src="/javascripts/project.js"></Script>
+</head>
+<body>
+    <div class="main_div">
+     <div class="box">
+        <div class="nav_bar">
+            <div class="div_logo " style="margin: 5px;">
+             <img class="logo1_img" src="/images/logo.png" alt="" >
+               <img class="logo2_img" src="/images/thegrill.png" alt="">
+            </div>
+            <div style="font-size: 22px; font-family: bold; color: #FFF;"> ADD NEW FOOD</div>
+            <div style="width: 50px; margin: 5px;">
+
+                <a href="/food/Display_all"> <img  style="width: 100%;" src="/images/list.png" alt=""> </a> 
+            </div>
+        </div> 
+
+    <form action="/food/submit_food " method="post" enctype="multipart/form-data">
+<div class="container">
+        <div class="row">
+            <div class="col-6"> 
+                <div> <b> Category Name</b></div>
+                <div>
+                    <select  name="categoryid" id="categoryid" class="form-select" aria-label="Default select example">
+                       <option selected>Select Category</option>
+                             
+                      </select>
+                </div>
+        </div>
+            <div class="col-6">
+                 <div> <b> SubCategory Name</b></div>
+                <div>
+                    <select name="subcategoryid" id="subcategoryid" class="form-select" aria-label="Default select example">
+                       <option selected>Select SubCategory</option>     
+                      </select>
+                </div>
+            </div>
+        </div>
+       <div class="row" style="margin-top: 10px;">
+           <div class="col-12">
+            <div><b>Food Name</b></div>
+            <input type="text" required name="foodname"  value="" class="form-control">
+           </div>
+         </div>
+
+
+
+         <div class="row" style="margin-top: 10px;">
+           <div class="col-12">
+            <div><b>Ingridients</b></div>
+            <input type="text" required name="ingridient"  value="" class="form-control">
+           </div>
+         </div>
+         <div class="row" style="margin-top: 10px;">
+           <div class="col-6">
+            <div><b>Price</b></div>
+            <input type="text" required name="price"  value="" class="form-control">
+           </div>
+          <div class="col-6">
+            <div><b>Offer</b></div>
+            <input type="text" required name="offer"  value="" class="form-control">
+           </div>
+         </div>
+
+
+         <div class="row" style="margin-top: 10px;">
+    <div class="col-6">
+        <input class="form-check-input" type="radio" name="status" value="available">
+        <label class="form-check-label" for="available">
+            Available
+        </label>
+    </div>
+
+    <div class="col-6">
+        <input class="form-check-input" type="radio" name="status"  value="not available" checked>
+        <label class="form-check-label" for="notavailable">
+            Not Available
+        </label>
+    </div>
+</div>
+ 
+  <div class="row">
+    <div><b>Picture</b></div>
+    <div>
+        <input type="file"  accept="images/*"   name="picture" value="" required class="form-control">
+    </div>
+  </div>
+
+  <div class="row" style="margin-top: 10px; ">
+    <div class="col-6" style="display: flex; justify-content: center;"> 
+       <button type="submit" class="btn btn-primary" style=" width: 40%">Submit</button>
+    </div>
+
+    <div class="col-6" style="display: flex; justify-content: center;">
+         <button type="reset" class="btn btn-primary" style="width: 40%;" >Reset</button>
+    </div>
+  </div>
+    <div class="row">
+        <div class="col-12">
+            <%= massage%>
+        </div>
+    </div>
+    </div>
+    </form>
+     </div>  
+    </div> 
+</body>
+</html>

@@ -1,0 +1,54 @@
+*{
+margin: 0%;
+padding: 0%;
+  box-sizing: border-box;
+}
+
+.main_div{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    font-family: Lato, sans-serif;
+}
+.box{
+    width: 75vw;
+    height: auto;  
+   border: 0.5px solid black;
+   padding: 5px;
+   border-radius: 5px;
+}
+.nav_bar{
+ width: 99%;
+ height: 90px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center; 
+  background-color: grey;
+  margin: 5px;
+}
+.div_logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    border: solid 1px;
+     border-radius: 30px;
+    background-color: #3a132a;
+    padding: 10px;
+    
+}
+.logo1_img{
+   
+    width: 100%;
+  
+    
+}
+.logo2_img{
+   
+    width: 100%;
+    margin-top: -7px;
+        
+}
